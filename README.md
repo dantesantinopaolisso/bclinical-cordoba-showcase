@@ -2,13 +2,11 @@
 
 > Case study público. El código fuente y la infraestructura permanecen privados.
 
-![B-Clinical Córdoba en producción](assets/bclinical-home.png)
-
-[Visitar B-Clinical Córdoba](https://www.bclinicalcordoba.com)
+![Captura del sitio de B-Clinical Córdoba](assets/bclinical-home.png)
 
 ## El producto
 
-Sitio web profesional en producción para especialistas, consultorios, cursos y contenidos de B-Clinical Córdoba.
+Sitio web profesional que desarrollé para el directorio de especialistas, consultorios, cursos y contenidos de B-Clinical Córdoba. La captura documenta la versión entregada.
 
 ## Mi rol
 
